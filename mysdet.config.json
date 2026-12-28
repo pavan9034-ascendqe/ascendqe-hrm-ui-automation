@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "generatedBy": "mySDET",
+  "project": {
+    "name": "AscendQE HRM UI Test Automation",
+    "automationProjectType": null
+  },
+  "suts": [],
+  "modules": [],
+  "folders": [
+    "config",
+    "docs",
+    "modules",
+    "reports",
+    "test-data",
+    "tests"
+  ]
+}
