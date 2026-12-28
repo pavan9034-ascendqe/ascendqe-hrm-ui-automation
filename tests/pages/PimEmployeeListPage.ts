@@ -16,7 +16,7 @@ export class PimEmployeeListPage {
   }
 
   private get searchButton() {
-    return this.page.getByRole('button', { name: 'Search', exact: true }).describe('Search button in the Employee Information filter section');
+    return this.page.locator('form').getByRole('button', { name: 'Search', exact: true }).describe('Search button in the Employee Information filter section');
   }
 
   private get deleteDialog() {
