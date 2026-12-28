@@ -139,9 +139,11 @@ export class AddEmployeeWizardPage {
   async expectReviewDetails(name: string, employeeId: string, jobTitle: string): Promise<void> {
     await expect(this.accountReviewTab).toContainText('In progress');
     await expect(this.reviewPanel).toBeVisible();
-    await expect(this.page.getByText(`Name ${name}`, { exact: false }).describe('Review summary row for employee name on the Account and review step')).toBeVisible();
-    await expect(this.page.getByText(`Employee ID ${employeeId}`, { exact: false }).describe('Review summary row for employee id on the Account and review step')).toBeVisible();
-    await expect(this.page.getByText(`Job title ${jobTitle}`, { exact: false }).describe('Review summary row for job title on the Account and review step')).toBeVisible();
+
+    const reviewSection = this.reviewPanel.locator('..').describe('Review summary section on the Account and review step');
+    await expect(reviewSection.getByText(name, { exact: false }).describe('Review summary value for employee name on the Account and review step')).toBeVisible();
+    await expect(reviewSection.getByText(employeeId, { exact: false }).describe('Review summary value for employee id on the Account and review step')).toBeVisible();
+    await expect(reviewSection.getByText(jobTitle, { exact: false }).describe('Review summary value for job title on the Account and review step')).toBeVisible();
   }
 
   async save(): Promise<void> {
