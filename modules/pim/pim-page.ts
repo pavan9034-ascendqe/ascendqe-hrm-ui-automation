@@ -28,8 +28,9 @@ export class PimPage {
   }
 
   private searchButton() {
-    return this.page
-      .getByRole('button', { name: 'Search' })
+    return this.employeeIdFilter()
+      .locator('xpath=ancestor::form[1]')
+      .getByRole('button', { name: 'Search', exact: true })
       .describe('Search button in the employee list filters');
   }
 
