@@ -1,8 +1,8 @@
 import { test } from '@playwright/test';
 
-import { AddEmployeeWizardPage } from '../../../modules/hrm/pages/AddEmployeeWizardPage';
-import { LoginPage } from '../../../modules/hrm/pages/LoginPage';
-import { PimEmployeePage } from '../../../modules/hrm/pages/PimEmployeePage';
+import { AddEmployeeWizardPage } from '../../modules/hrm/pages/AddEmployeeWizardPage';
+import { LoginPage } from '../../modules/hrm/pages/LoginPage';
+import { PimEmployeePage } from '../../modules/hrm/pages/PimEmployeePage';
 
 const adminUsername = process.env.ADMIN_USERNAME;
 const adminPassword = process.env.ADMIN_PASSWORD;
